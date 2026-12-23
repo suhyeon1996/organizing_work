@@ -5,9 +5,9 @@ const puppeteer = require('puppeteer');
 const fs = require('fs');
 const path = require('path');
 
-// 👇 여기에 네이버 ID/PW를 직접 입력하세요
-const NAVER_ID = '';
-const NAVER_PW = '';
+// 로그인 정보는 환경변수로 넣는다 (코드에 적지 않기)
+const NAVER_ID = process.env.NAVER_ID;
+const NAVER_PW = process.env.NAVER_PW;
 
 (async () => {
   const browser = await puppeteer.launch({
